@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hey there 👋 I'm Amelia.
+
+🏫 MSCS @ Stanford, BSCF @ CMU
 
 <!--
 **ameliakuang/ameliakuang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
